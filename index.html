@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TaskMaster</title>
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1 class="main-title">YTask</h1>
+    <p class="subtitle">Your intelligent to-do list</p>
+    <div class="card">
+      <form id="filter-form" class="filter-form">
+        <input 
+          type="text" 
+          id="search-input" 
+          class="input"
+          placeholder="Cari To-do Listmu disini"
+        >
+        <button type="button" id="filter-btn" class="btn btn-primary">Search</button>
+      </form>
+      <form id="todo-form" class="todo-form">
+        <input 
+          type="text" 
+          id="todo-input" 
+          class="input"
+          placeholder="What needs to be done?" 
+          required
+        >
+        <input 
+          type="date" 
+          id="date-input" 
+          class="input"
+          required
+        >
+        <button 
+          type="submit" 
+          class="btn btn-add"
+        >
+          <span class="plus">+</span> Add Task
+        </button>
+      </form>
+      <div class="task-filter-group" >
+        <button type="button" class="btn btn-secondary task-filter-btn" data-filter="all">All</button>
+        <button type="button" class="btn btn-secondary task-filter-btn" data-filter="pending">Pending</button>
+        <button type="button" class="btn btn-secondary task-filter-btn" data-filter="completed">Completed</button>
+      </div>
+      <p id="form-error" class="form-error hidden"></p>
+      <ul id="todo-list" class="todo-list">
+        <!-- To-Do items will appear here -->
+      </ul>
+    </div>
+  </div>
+  <footer class="cp">
+    &copy; 2025 Fardan.
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
